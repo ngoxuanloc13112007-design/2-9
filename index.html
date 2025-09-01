@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 18 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .envelope {
+      width: 320px;
+      height: 220px;
+      position: relative;
+      background: #fff0f5;
+      border: 2px solid #ff69b4;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .envelope:hover {
+      transform: scale(1.05);
+    }
+
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      background: #ff69b4;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transition: transform 0.6s;
+      transform-origin: top;
+    }
+
+    .message {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0);
+      width: 85%;
+      background: #fff;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+      font-size: 15px;
+      color: #ff1493;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.6s;
+      line-height: 1.5;
+    }
+
+    .open .flap {
+      transform: rotateX(180deg);
+    }
+
+    .open .message {
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    h2 {
+      margin: 0 0 10px 0;
+      color: #ff1493;
+    }
+  </style>
+</head>
+<body>
+  <div class="envelope" onclick="this.classList.toggle('open')">
+    <div class="flap"></div>
+    <div class="message">
+      <h2>💖 Happy 18 💖</h2>
+      <p>Chúc mừng sinh nhật tuổi 18 ni cụa t. T mong b luôn rạng rỡ, hạnh phúc, xink đẹp và bước vào tuổi trường thành, tuổi mới thật nhiều ước mơ và thành công trog năm học sắp tới. Cảm ơn b vì đã đến bên t, tuổi mới hãy để t được phép đồng hành cùng b trong chặng đường tiếp theo nhak “mãi yêu b” luv💕 (“” rờ là lớn hơn e lộk ròi cj Chi ơi=))””</p>
+    </div>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.querySelector(".envelope").classList.add("open");
+    }, 2000);
+  </script>
+</body>
+</html>
